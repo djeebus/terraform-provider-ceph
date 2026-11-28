@@ -8,7 +8,16 @@ description: |-
 
 # ceph Provider
 
+Every provider argument can instead be set with an environment variable:
 
+| Argument      | Environment variable |
+|---------------|----------------------|
+| `cluster`     | `CEPH_CLUSTER`       |
+| `config_path` | `CEPH_CONF`          |
+| `entity`      | `CEPH_ENTITY`        |
+| `key`         | `CEPH_KEY`           |
+| `keyring`     | `CEPH_KEYRING`       |
+| `mon_host`    | `CEPH_MON_HOST`      |
 
 
 
@@ -17,9 +26,9 @@ description: |-
 
 ### Optional
 
-- `cluster` (String) The name of the Ceph cluster to use.
-- `config_path` (String) Path to the ceph config
-- `entity` (String) The cephx entity to use to connect to Ceph (i.e.: client.admin).
-- `key` (String) The actual key (not a path to a file) to use to connect to Ceph.
-- `keyring` (String) The actual keyring (not a path to a file) to use to connect to Ceph.
-- `mon_host` (String) List of mon to connect to Ceph.
+- `cluster` (String) The name of the Ceph cluster to use. Can also be set with the `CEPH_CLUSTER` environment variable.
+- `config_path` (String) Path to the ceph config. Can also be set with the `CEPH_CONF` environment variable.
+- `entity` (String) The cephx entity to use to connect to Ceph (i.e.: client.admin). Can also be set with the `CEPH_ENTITY` environment variable.
+- `key` (String, Sensitive) The actual key (not a path to a file) to use to connect to Ceph. Can also be set with the `CEPH_KEY` environment variable.
+- `keyring` (String, Sensitive) The actual keyring (not a path to a file) to use to connect to Ceph. Can also be set with the `CEPH_KEYRING` environment variable.
+- `mon_host` (String) List of mon to connect to Ceph. Can also be set with the `CEPH_MON_HOST` environment variable.
